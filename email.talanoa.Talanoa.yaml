@@ -33,8 +33,8 @@ modules:
       - install -Dm644 talanoa/LICENSE talanoa/LICENSES.chromium.html -t ${FLATPAK_DEST}/share/licenses/${FLATPAK_ID}
     sources:
       - type: archive
-        url: https://github.com/talanoa-email/desktop-releases/releases/download/v1.3.7/Talanoa-linux-x64-1.3.7.zip
-        sha256: 7fda4743202eba01efaa1dbbf97d762f208272feeb6250faf136ec3a26f00b6e
+        url: https://github.com/talanoa-email/desktop-releases/releases/download/v1.3.8/Talanoa-linux-x64-1.3.8.zip
+        sha256: 049eac63aaf4a4d4f2c94c3ac73199a2a63a1d1b19bcac31e14429901a82fe24
         dest: talanoa
         x-checker-data:
           type: github
@@ -45,8 +45,8 @@ modules:
       - type: file
         path: talanoa.sh
       - type: archive
-        url: https://github.com/talanoa-email/desktop-releases/releases/download/v1.3.7/talanoa-1.3.7-desktop-metadata.tar.gz
-        sha256: 53d98a46afa562eacde0eeb472204ac26c8d9a3f480b22712503f4c8429ed82b
+        url: https://github.com/talanoa-email/desktop-releases/releases/download/v1.3.8/talanoa-1.3.8-desktop-metadata.tar.gz
+        sha256: 5def4b35ceb950ef1162b57d2ccf558b353a752788cd1858b61b55fea528fd2d
         strip-components: 0
         x-checker-data:
           type: github
